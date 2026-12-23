@@ -1,7 +1,6 @@
 [
-	{ "login": "ethan-leonard", "name": "Ethan", "planet": "earth" },
-	{ "login": "kbdevs", "name": "Karsten", "planet": "mars" },
-	{ "login": "Timmy0x", "name": "Timmy", "planet": "saturn" },
-	{ "login": "blakeandersonw", "name": "Blake", "planet": "uranus" },
-	{ "login": "chang-07", "name": "Chang", "planet": "neptune" }
+	{ "login": "ethan-leonard", "name": "Ethan", "sky": "dawn", "animal": "lion" },
+	{ "login": "blakeandersonw", "name": "Blake", "sky": "day", "animal": "bear" },
+	{ "login": "Timmy0x", "name": "Timmy", "sky": "dusk", "animal": "wolf" },
+	{ "login": "kbdevs", "name": "Karsten", "sky": "night", "animal": "panther" }
 ]
