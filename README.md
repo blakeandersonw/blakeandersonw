@@ -2,7 +2,7 @@
 
 <a href="https://ecogpt.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/blakeandersonw/blakeandersonw/output/hero.png"><source media="(max-width: 543px)" srcset="https://raw.githubusercontent.com/blakeandersonw/blakeandersonw/output/hero-small.webp"><img alt="Blake. A year of contributions, growing as a forest on a small planet." src="https://raw.githubusercontent.com/blakeandersonw/blakeandersonw/output/hero.webp" width="100%"></picture></a>
 
-I'm working on [Eco](https://eco.ai). We're building a playground for your ideas.
+I'm working on [EcoGPT](https://ecogpt.com). We're building a playground for your ideas.
 
 Our mission is to build AI tools that help people create, learn, and have fun.
 
@@ -10,7 +10,7 @@ Our mission is to build AI tools that help people create, learn, and have fun.
 
 **Experience**
 
-- Co-founder @ [Eco](https://eco.ai) (6M users, 425k trees planted)
+- Co-founder @ [EcoGPT](https://ecogpt.com) (6M users, 425k trees planted)
 - Co-founder @ [Cal AI](https://calai.app) (20M users, $100M revenue)
 
 **Accomplishments**
